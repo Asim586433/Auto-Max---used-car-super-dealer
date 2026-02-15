@@ -1,0 +1,2553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AUTO MAX - Premium Used Car Super Dealer. 15+ years of experience in automobile trading, import & export. Serving Pakistan, Asia, Middle East, and Africa. APDA affiliated.">
+    <meta name="keywords" content="used cars, auto trading, car import export, Japanese cars, Toyota, Honda, Nissan, Pakistan, Thailand, APDA, vehicle dealership">
+    <meta name="author" content="AUTO MAX">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="AUTO MAX | Used Car Super Dealer - Import & Export">
+    <meta property="og:description" content="Premium automobile trading company with 15+ years experience. Serving international markets with Japanese and international vehicles.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.automax.com">
+    
+    <title>AUTO MAX | Used Car Super Dealer - Import & Export</title>
+    
+    <!-- Favicon Placeholder -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==========================================
+           CSS VARIABLES & RESET
+           ========================================== */
+        :root {
+            --primary-red: #DC2626;
+            --primary-red-dark: #B91C1C;
+            --primary-red-light: #EF4444;
+            --pure-black: #0A0A0A;
+            --dark-gray: #1F1F1F;
+            --medium-gray: #4B5563;
+            --light-gray: #9CA3AF;
+            --off-white: #F9FAFB;
+            --pure-white: #FFFFFF;
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--pure-white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--pure-black);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-smooth);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-padding {
+            padding: 5rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--primary-red);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            color: var(--medium-gray);
+            font-size: 1.125rem;
+            max-width: 600px;
+            margin: 1.5rem auto 0;
+        }
+
+        /* ==========================================
+           NAVIGATION
+           ========================================== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            transition: var(--transition-smooth);
+        }
+
+        .navbar.scrolled {
+            box-shadow: var-shadow-md;
+            background: rgba(255, 255, 255, 0.98);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-red);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 800;
+            font-family: 'Montserrat', sans-serif;
+            box-shadow: var(--shadow-md);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-main {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--pure-black);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-tagline {
+            font-size: 0.75rem;
+            color: var(--primary-red);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--dark-gray);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-red);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-link:hover {
+            color: var(--primary-red);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--primary-red);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+            transition: var(--transition-smooth);
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-cta:hover {
+            background: var(--primary-red-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--dark-gray);
+            transition: var(--transition-smooth);
+            border-radius: 3px;
+        }
+
+        /* ==========================================
+           HERO SECTION
+           ========================================== */
+        .hero {
+            margin-top: 80px;
+            min-height: calc(100vh - 80px);
+            background: linear-gradient(135deg, var(--pure-black) 0%, var(--dark-gray) 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23DC2626" fill-opacity="0.05"><path d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/></g></g></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(220, 38, 38, 0.2);
+            color: var(--primary-red-light);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(220, 38, 38, 0.3);
+        }
+
+        .hero-badge::before {
+            content: '★';
+            color: var(--primary-red);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--pure-white);
+            margin-bottom: 1rem;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .hero h1 span {
+            color: var(--primary-red);
+            position: relative;
+        }
+
+        .hero-tagline {
+            font-size: 1.5rem;
+            color: var(--light-gray);
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            color: var(--light-gray);
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--primary-red);
+            color: white;
+            box-shadow: 0 4px 14px 0 rgba(220, 38, 38, 0.39);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-red-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(220, 38, 38, 0.23);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: white;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 3rem;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary-red);
+            display: block;
+        }
+
+        .stat-label {
+            color: var(--light-gray);
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ==========================================
+           ABOUT SECTION
+           ========================================== */
+        .about {
+            background: var(--off-white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            color: var(--medium-gray);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .about-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-red);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .feature-text h4 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .feature-text p {
+            font-size: 0.875rem;
+            color: var(--light-gray);
+            margin: 0;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image-main {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            background: linear-gradient(135deg, var(--dark-gray) 0%, var(--pure-black) 100%);
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 5rem;
+            position: relative;
+        }
+
+        .about-image-badge {
+            position: absolute;
+            bottom: -20px;
+            left: -20px;
+            background: var(--primary-red);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+        }
+
+        .about-image-badge .years {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            display: block;
+            line-height: 1;
+        }
+
+        .about-image-badge .text {
+            font-size: 0.875rem;
+            opacity: 0.9;
+        }
+
+        /* ==========================================
+           SERVICES SECTION
+           ========================================== */
+        .services {
+            background: var(--pure-white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--off-white);
+            padding: 2.5rem;
+            border-radius: 16px;
+            transition: var(--transition-smooth);
+            border: 1px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary-red);
+            transform: scaleX(0);
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+            border-color: rgba(220, 38, 38, 0.1);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: white;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            color: var(--primary-red);
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--medium-gray);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ==========================================
+           PRODUCTS SECTION
+           ========================================== */
+        .products {
+            background: var(--pure-black);
+            color: white;
+        }
+
+        .products .section-header h2 {
+            color: white;
+        }
+
+        .products .section-header p {
+            color: var(--light-gray);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--dark-gray);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border-color: var(--primary-red);
+        }
+
+        .product-image {
+            height: 200px;
+            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50%;
+            background: linear-gradient(to top, var(--dark-gray), transparent);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--primary-red);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-info h3 {
+            color: white;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-info p {
+            color: var(--light-gray);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.875rem;
+            color: var(--primary-red);
+            font-weight: 600;
+        }
+
+        /* ==========================================
+           BRANDS SECTION
+           ========================================== */
+        .brands {
+            background: var(--off-white);
+            padding: 4rem 0;
+        }
+
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            justify-items: center;
+        }
+
+        .brand-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-smooth);
+            width: 100%;
+            text-align: center;
+            border: 2px solid transparent;
+        }
+
+        .brand-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-red);
+        }
+
+        .brand-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--dark-gray);
+            letter-spacing: -1px;
+        }
+
+        .brand-item:hover .brand-logo {
+            color: var(--primary-red);
+        }
+
+        /* ==========================================
+           MARKETS SECTION
+           ========================================== */
+        .markets {
+            background: var(--pure-white);
+        }
+
+        .markets-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .market-card {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 300px;
+            background: var(--dark-gray);
+            display: flex;
+            align-items: flex-end;
+            padding: 2rem;
+            transition: var(--transition-smooth);
+        }
+
+        .market-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%);
+            z-index: 1;
+        }
+
+        .market-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+        }
+
+        .market-content h3 {
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .market-content p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .market-flag {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-red);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            z-index: 2;
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* ==========================================
+           STRENGTHS SECTION
+           ========================================== */
+        .strengths {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--primary-red-dark) 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .strengths::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        .strengths .section-header h2 {
+            color: white;
+        }
+
+        .strengths .section-header h2::after {
+            background: white;
+        }
+
+        .strengths .section-header p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .strengths-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .strength-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            transition: var(--transition-smooth);
+        }
+
+        .strength-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .strength-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .strength-item h3 {
+            color: white;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .strength-item p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================
+           REGISTRATION SECTION
+           ========================================== */
+        .registration {
+            background: var(--off-white);
+        }
+
+        .registration-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .reg-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: var(--transition-smooth);
+        }
+
+        .reg-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .reg-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid var(--off-white);
+        }
+
+        .reg-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-red);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.75rem;
+        }
+
+        .reg-title h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .reg-title span {
+            color: var(--primary-red);
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .reg-details {
+            space-y: 1rem;
+        }
+
+        .reg-detail {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--off-white);
+        }
+
+        .reg-detail:last-child {
+            border-bottom: none;
+        }
+
+        .reg-detail span:first-child {
+            color: var(--medium-gray);
+            font-weight: 500;
+        }
+
+        .reg-detail span:last-child {
+            color: var(--dark-gray);
+            font-weight: 600;
+            text-align: right;
+        }
+
+        .apda-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--primary-red);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================
+           OFFICES SECTION
+           ========================================== */
+        .offices {
+            background: var(--pure-white);
+        }
+
+        .offices-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .office-card {
+            background: var(--off-white);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            border: 2px solid transparent;
+        }
+
+        .office-card:hover {
+            border-color: var(--primary-red);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .office-header {
+            background: var(--dark-gray);
+            color: white;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .office-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 150px;
+            height: 150px;
+            background: var(--primary-red);
+            opacity: 0.1;
+            border-radius: 50%;
+            transform: translate(30%, -30%);
+        }
+
+        .office-country {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary-red);
+        }
+
+        .office-header h3 {
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .office-body {
+            padding: 2rem;
+        }
+
+        .office-info-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .office-info-icon {
+            width: 40px;
+            height: 40px;
+            background: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-red);
+            font-size: 1.25rem;
+            flex-shrink: 0;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .office-info-content h4 {
+            font-size: 0.875rem;
+            color: var(--medium-gray);
+            margin-bottom: 0.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .office-info-content p {
+            color: var(--dark-gray);
+            font-weight: 600;
+            line-height: 1.5;
+        }
+
+        .office-info-content a {
+            color: var(--primary-red);
+            font-weight: 600;
+        }
+
+        .office-info-content a:hover {
+            text-decoration: underline;
+        }
+
+        .rep-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            margin-top: 0.5rem;
+            font-size: 0.875rem;
+            color: var(--dark-gray);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* ==========================================
+           CONTACT SECTION
+           ========================================== */
+        .contact {
+            background: linear-gradient(135deg, var(--pure-black) 0%, var(--dark-gray) 100%);
+            color: white;
+            position: relative;
+        }
+
+        .contact::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z" fill="%23DC2626" fill-opacity="0.05" fill-rule="evenodd"/></svg>');
+            opacity: 0.5;
+        }
+
+        .contact .section-header h2 {
+            color: white;
+        }
+
+        .contact .section-header p {
+            color: var(--light-gray);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .contact-form-wrapper {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            color: white;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-red);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: var(--medium-gray);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .form-error {
+            color: var(--primary-red-light);
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .form-group.error input,
+        .form-group.error textarea,
+        .form-group.error select {
+            border-color: var(--primary-red);
+        }
+
+        .form-group.error .form-error {
+            display: block;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1rem;
+            background: var(--primary-red);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .submit-btn:hover {
+            background: var(--primary-red-dark);
+            transform: translateY(-2px);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .contact-info h3 {
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-text {
+            color: var(--light-gray);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-method-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(220, 38, 38, 0.2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-red);
+            font-size: 1.25rem;
+            border: 1px solid rgba(220, 38, 38, 0.3);
+        }
+
+        .contact-method-info h4 {
+            color: white;
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-method-info p {
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================
+           FOOTER
+           ========================================== */
+        .footer {
+            background: var(--pure-black);
+            color: white;
+            padding: 4rem 0 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand .logo {
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-brand .logo-main {
+            color: white;
+        }
+
+        .footer-brand p {
+            color: var(--light-gray);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-smooth);
+            font-size: 1.25rem;
+        }
+
+        .social-link:hover {
+            background: var(--primary-red);
+            transform: translateY(-3px);
+        }
+
+        .footer-column h4 {
+            color: white;
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.75rem;
+        }
+
+        .footer-column h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--primary-red);
+            border-radius: 2px;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: var(--light-gray);
+            transition: var(--transition-smooth);
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-red);
+            transform: translateX(5px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-bottom p {
+            color: var(--medium-gray);
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-bottom-links a {
+            color: var(--medium-gray);
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom-links a:hover {
+            color: var(--primary-red);
+        }
+
+        /* ==========================================
+           RESPONSIVE DESIGN
+           ========================================== */
+        @media (max-width: 1024px) {
+            .about-grid,
+            .registration-grid,
+            .offices-grid,
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 80px;
+                flex-direction: column;
+                background: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: var(--shadow-lg);
+                padding: 2rem 0;
+                gap: 1.5rem;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hamburger.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .hamburger.active span:nth-child(1) {
+                transform: translateY(8px) rotate(45deg);
+            }
+
+            .hamburger.active span:nth-child(3) {
+                transform: translateY(-8px) rotate(-45deg);
+            }
+
+            .hero {
+                margin-top: 60px;
+                min-height: auto;
+                padding: 4rem 0;
+            }
+
+            .nav-container {
+                height: 60px;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.25rem;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .contact-form-wrapper {
+                padding: 1.5rem;
+            }
+        }
+
+        /* ==========================================
+           ANIMATIONS
+           ========================================== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Loading Spinner */
+        .spinner {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        .submit-btn.loading .spinner {
+            display: inline-block;
+        }
+
+        .submit-btn.loading .btn-text {
+            display: none;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Success Message */
+        .form-success {
+            display: none;
+            background: rgba(34, 197, 94, 0.2);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            color: #86efac;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        .form-success.show {
+            display: block;
+            animation: fadeInUp 0.5s ease-out;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION
+         ========================================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">AM</div>
+                <div class="logo-text">
+                    <span class="logo-main">AUTO MAX</span>
+                    <span class="logo-tagline">Used Car Super Dealer</span>
+                </div>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#markets" class="nav-link">Markets</a></li>
+                <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">Trusted by International Dealers</div>
+                <h1>Premium Automobile <span>Trading</span> & Export Solutions</h1>
+                <p class="hero-tagline">Used Car Super Dealer</p>
+                <p class="hero-description">
+                    With over 15 years of excellence, AUTO MAX is your trusted partner for international automobile trading. 
+                    We specialize in the import and export of quality vehicles across Pakistan, Asia, Middle East, and Africa.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">
+                        Explore Inventory →
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Get Quote
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">Continents Served</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">APDA</span>
+                        <span class="stat-label">Certified Member</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT SECTION
+         ========================================== -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <h2>Leading Automobile Trading Enterprise</h2>
+                    <p>
+                        AUTO MAX is a well-established automobile trading business based in Rawalpindi, Pakistan, 
+                        with registered operations in Thailand. We specialize in the sale, purchase, and international 
+                        import and export of vehicles, serving clients across multiple continents.
+                    </p>
+                    <p>
+                        Our commitment to professionalism, transparency, and reliable business practices has made us 
+                        a preferred partner for dealers and individual buyers worldwide. As an officially affiliated 
+                        member of the All Pakistan Car Dealers & Importers Association (APDA), we maintain the highest 
+                        standards of industry excellence.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">🌍</div>
+                            <div class="feature-text">
+                                <h4>Global Reach</h4>
+                                <p>Exporting to Asia, Middle East & Africa</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Quality Assured</h4>
+                                <p>Inspection & condition verification</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">📋</div>
+                            <div class="feature-text">
+                                <h4>Full Documentation</h4>
+                                <p>Trade documentation assistance</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">🚢</div>
+                            <div class="feature-text">
+                                <h4>Logistics Support</h4>
+                                <p>Shipping coordination worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image animate-on-scroll">
+                    <div class="about-image-main">
+                        🚗
+                    </div>
+                    <div class="about-image-badge">
+                        <span class="years">15+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SERVICES SECTION
+         ========================================== -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Our Services</h2>
+                <p>Comprehensive automobile trading solutions tailored for international markets</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">🔍</div>
+                    <h3>Vehicle Sourcing</h3>
+                    <p>Strategic procurement of new and used vehicles from trusted suppliers and auctions across Japan and international markets.</p>
+                </div>
+                
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">🌐</div>
+                    <h3>Import & Export</h3>
+                    <p>End-to-end international trade services handling all aspects of cross-border vehicle transactions and compliance.</p>
+                </div>
+                
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">🏢</div>
+                    <h3>Wholesale Trading</h3>
+                    <p>Bulk vehicle supply for dealerships and fleet operators with competitive pricing and consistent availability.</p>
+                </div>
+                
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">📄</div>
+                    <h3>Documentation</h3>
+                    <p>Complete trade documentation assistance including customs clearance, registration, and export/import paperwork.</p>
+                </div>
+                
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">🔧</div>
+                    <h3>Inspection Services</h3>
+                    <p>Professional condition verification and quality assessment to ensure export-grade vehicle standards.</p>
+                </div>
+                
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">🚢</div>
+                    <h3>Logistics Coordination</h3>
+                    <p>Worldwide shipping and transportation management with reliable logistics partners and tracking systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         PRODUCTS SECTION
+         ========================================== -->
+    <section class="products section-padding" id="products">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Our Products</h2>
+                <p>Quality vehicles sourced from top Japanese and international manufacturers</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image">
+                        <span class="product-badge">Popular</span>
+                        🚙
+                    </div>
+                    <div class="product-info">
+                        <h3>Passenger Vehicles</h3>
+                        <p>Sedans, hatchbacks, and SUVs for personal and family use. Premium Japanese models available.</p>
+                        <div class="product-meta">
+                            <span>New & Used</span>
+                            <span>•</span>
+                            <span>Multiple Brands</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image">
+                        <span class="product-badge">Export Grade</span>
+                        🚐
+                    </div>
+                    <div class="product-info">
+                        <h3>Japanese Used Cars</h3>
+                        <p>High-quality reconditioned vehicles directly sourced from Japanese auctions and dealers.</p>
+                        <div class="product-meta">
+                            <span>Grade A Quality</span>
+                            <span>•</span>
+                            <span>Full History</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image">
+                        <span class="product-badge">Commercial</span>
+                        🚚
+                    </div>
+                    <div class="product-info">
+                        <h3>Commercial Vehicles</h3>
+                        <p>Pickup trucks, vans, and heavy-duty vehicles for business and industrial applications.</p>
+                        <div class="product-meta">
+                            <span>Isuzu</span>
+                            <span>•</span>
+                            <span>Toyota</span>
+                            <span>•</span>
+                            <span>Mitsubishi</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image">
+                        <span class="product-badge">Fleet</span>
+                        🚗
+                    </div>
+                    <div class="product-info">
+                        <h3>Fleet Vehicles</h3>
+                        <p>Bulk supply solutions for rental companies, corporate fleets, and dealership inventory.</p>
+                        <div class="product-meta">
+                            <span>Volume Discounts</span>
+                            <span>•</span>
+                            <span>Dealer Pricing</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image">
+                        <span class="product-badge">Custom</span>
+                        🔧
+                    </div>
+                    <div class="product-info">
+                        <h3>Special Requests</h3>
+                        <p>Specific model sourcing on demand. Tell us what you need, and we'll find it for you.</p>
+                        <div class="product-meta">
+                            <span>Global Search</span>
+                            <span>•</span>
+                            <span>Procurement</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image">
+                        <span class="product-badge">Premium</span>
+                        🏎️
+                    </div>
+                    <div class="product-info">
+                        <h3>Export-Grade Units</h3>
+                        <p>Certified export-quality vehicles meeting international standards and specifications.</p>
+                        <div class="product-meta">
+                            <span>Certified</span>
+                            <span>•</span>
+                            <span>Inspected</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         BRANDS SECTION
+         ========================================== -->
+    <section class="brands">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Brands We Deal In</h2>
+                <p>Authorized trading partner for leading Japanese and international manufacturers</p>
+            </div>
+            
+            <div class="brands-grid">
+                <div class="brand-item animate-on-scroll">
+                    <div class="brand-logo">TOYOTA</div>
+                </div>
+                <div class="brand-item animate-on-scroll">
+                    <div class="brand-logo">HONDA</div>
+                </div>
+                <div class="brand-item animate-on-scroll">
+                    <div class="brand-logo">NISSAN</div>
+                </div>
+                <div class="brand-item animate-on-scroll">
+                    <div class="brand-logo">SUZUKI</div>
+                </div>
+                <div class="brand-item animate-on-scroll">
+                    <div class="brand-logo">MITSUBISHI</div>
+                </div>
+                <div class="brand-item animate-on-scroll">
+                    <div class="brand-logo">MAZDA</div>
+                </div>
+                <div class="brand-item animate-on-scroll">
+                    <div class="brand-logo">ISUZU</div>
+                </div>
+                <div class="brand-item animate-on-scroll">
+                    <div class="brand-logo">LEXUS</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         MARKETS SECTION
+         ========================================== -->
+    <section class="markets section-padding" id="markets">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Our Markets</h2>
+                <p>Serving clients across multiple continents with reliable automobile trading solutions</p>
+            </div>
+            
+            <div class="markets-grid">
+                <div class="market-card animate-on-scroll">
+                    <div class="market-flag">🇵🇰</div>
+                    <div class="market-content">
+                        <h3>Pakistan</h3>
+                        <p>Domestic market headquarters with nationwide dealer network and direct sales operations.</p>
+                    </div>
+                </div>
+                
+                <div class="market-card animate-on-scroll">
+                    <div class="market-flag">🇹🇭</div>
+                    <div class="market-content">
+                        <h3>Thailand</h3>
+                        <p>Registered trading hub for Southeast Asian markets with local procurement capabilities.</p>
+                    </div>
+                </div>
+                
+                <div class="market-card animate-on-scroll">
+                    <div class="market-flag">🌏</div>
+                    <div class="market-content">
+                        <h3>Asia Pacific</h3>
+                        <p>Expanding network across Asian markets with specialized export services.</p>
+                    </div>
+                </div>
+                
+                <div class="market-card animate-on-scroll">
+                    <div class="market-flag">🌍</div>
+                    <div class="market-content">
+                        <h3>Middle East & Africa</h3>
+                        <p>Dedicated export channels to UAE, Saudi Arabia, Kenya, Tanzania, and beyond.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         STRENGTHS SECTION
+         ========================================== -->
+    <section class="strengths section-padding">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Why Choose AUTO MAX</h2>
+                <p>Building trust through excellence in international automobile trading</p>
+            </div>
+            
+            <div class="strengths-grid">
+                <div class="strength-item animate-on-scroll">
+                    <div class="strength-icon">⭐</div>
+                    <h3>15+ Years Experience</h3>
+                    <p>Deep industry knowledge and established relationships built over a decade and a half.</p>
+                </div>
+                
+                <div class="strength-item animate-on-scroll">
+                    <div class="strength-icon">🏆</div>
+                    <h3>APDA Credibility</h3>
+                    <p>Official member of All Pakistan Car Dealers & Importers Association ensuring industry standards.</p>
+                </div>
+                
+                <div class="strength-item animate-on-scroll">
+                    <div class="strength-icon">🤝</div>
+                    <h3>Transparent Practices</h3>
+                    <p>Clear communication, honest pricing, and ethical business conduct in every transaction.</p>
+                </div>
+                
+                <div class="strength-item animate-on-scroll">
+                    <div class="strength-icon">🌐</div>
+                    <h3>Global Network</h3>
+                    <p>Extensive dealer and supplier connections across Pakistan, Thailand, Japan, and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         REGISTRATION SECTION
+         ========================================== -->
+    <section class="registration section-padding">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Company Registration & Legitimacy</h2>
+                <p>Fully registered and compliant operations in Pakistan and Thailand</p>
+            </div>
+            
+            <div class="registration-grid">
+                <div class="reg-card animate-on-scroll">
+                    <div class="reg-header">
+                        <div class="reg-icon">🇹🇭</div>
+                        <div class="reg-title">
+                            <h3>Thailand Registration</h3>
+                            <span>AUTO MAX (188) CO., LTD.</span>
+                        </div>
+                    </div>
+                    <div class="reg-details">
+                        <div class="reg-detail">
+                            <span>Registration No.</span>
+                            <span>03471201580464</span>
+                        </div>
+                        <div class="reg-detail">
+                            <span>Registered Capital</span>
+                            <span>THB 5,000,000</span>
+                        </div>
+                        <div class="reg-detail">
+                            <span>Director</span>
+                            <span>Ms. Jidapa Chanruang</span>
+                        </div>
+                        <div class="reg-detail">
+                            <span>Location</span>
+                            <span>Chonburi, Thailand</span>
+                        </div>
+                        <div class="reg-detail">
+                            <span>Authority</span>
+                            <span>DBD, Ministry of Commerce</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reg-card animate-on-scroll">
+                    <div class="reg-header">
+                        <div class="reg-icon">🇵🇰</div>
+                        <div class="reg-title">
+                            <h3>Pakistan Operations</h3>
+                            <span>Rawalpindi Based</span>
+                        </div>
+                    </div>
+                    <div class="reg-details">
+                        <div class="reg-detail">
+                            <span>Representative</span>
+                            <span>Mr. Muhammad Jamil Qureshi</span>
+                        </div>
+                        <div class="reg-detail">
+                            <span>Position</span>
+                            <span>Business Owner</span>
+                        </div>
+                        <div class="reg-detail">
+                            <span>APDA Role</span>
+                            <span>General Secretary - Rawalpindi</span>
+                        </div>
+                        <div class="reg-detail">
+                            <span>Experience</span>
+                            <span>15+ Years in Industry</span>
+                        </div>
+                        <div class="reg-detail">
+                            <span>Location</span>
+                            <span>Rawalpindi, Pakistan</span>
+                        </div>
+                    </div>
+                    <div class="apda-badge">
+                        ★ APDA Certified Member
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         OFFICES SECTION
+         ========================================== -->
+    <section class="offices section-padding">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Our Offices</h2>
+                <p>Strategic locations to serve you better across Asia</p>
+            </div>
+            
+            <div class="offices-grid">
+                <div class="office-card animate-on-scroll">
+                    <div class="office-header">
+                        <div class="office-country">
+                            <span>🇵🇰</span>
+                            <span>Pakistan Office</span>
+                        </div>
+                        <h3>Rawalpindi, Pakistan</h3>
+                    </div>
+                    <div class="office-body">
+                        <div class="office-info-item">
+                            <div class="office-info-icon">👤</div>
+                            <div class="office-info-content">
+                                <h4>Representative</h4>
+                                <p>Mr. Muhammad Jamil Qureshi</p>
+                                <span class="rep-badge">General Secretary - APDA Rawalpindi</span>
+                            </div>
+                        </div>
+                        
+                        <div class="office-info-item">
+                            <div class="office-info-icon">📞</div>
+                            <div class="office-info-content">
+                                <h4>Phone</h4>
+                                <p><a href="tel:062-008-5344">062-008-5344</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="office-info-item">
+                            <div class="office-info-icon">✉️</div>
+                            <div class="office-info-content">
+                                <h4>Email</h4>
+                                <p><a href="mailto:Qureshijamil160@gmail.com">Qureshijamil160@gmail.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="office-info-item">
+                            <div class="office-info-icon">📍</div>
+                            <div class="office-info-content">
+                                <h4>Address</h4>
+                                <p>Rawalpindi, Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="office-card animate-on-scroll">
+                    <div class="office-header">
+                        <div class="office-country">
+                            <span>🇹🇭</span>
+                            <span>Thailand Office</span>
+                        </div>
+                        <h3>Chonburi, Thailand</h3>
+                    </div>
+                    <div class="office-body">
+                        <div class="office-info-item">
+                            <div class="office-info-icon">🏢</div>
+                            <div class="office-info-content">
+                                <h4>Company</h4>
+                                <p>AUTO MAX (188) CO., LTD.</p>
+                                <span class="rep-badge">Reg. No: 03471201580464</span>
+                            </div>
+                        </div>
+                        
+                        <div class="office-info-item">
+                            <div class="office-info-icon">👤</div>
+                            <div class="office-info-content">
+                                <h4>Director</h4>
+                                <p>Ms. Jidapa Chanruang</p>
+                            </div>
+                        </div>
+                        
+                        <div class="office-info-item">
+                            <div class="office-info-icon">📞</div>
+                            <div class="office-info-content">
+                                <h4>Phone</h4>
+                                <p><a href="tel:064-339-5996">064-339-5996</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="office-info-item">
+                            <div class="office-info-icon">✉️</div>
+                            <div class="office-info-content">
+                                <h4>Email</h4>
+                                <p><a href="mailto:jidapachanruang@gmail.com">jidapachanruang@gmail.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="office-info-item">
+                            <div class="office-info-icon">📍</div>
+                            <div class="office-info-content">
+                                <h4>Address</h4>
+                                <p>16/61 Nong Prue Sub-district, Bang Lamung District, Chonburi 20150, Thailand</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Get In Touch</h2>
+                <p>Ready to discuss your automobile trading requirements? Contact us today.</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-form-wrapper animate-on-scroll">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                            <span class="form-error">Please enter your full name</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            <span class="form-error">Please enter a valid email address</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+92 300 1234567">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="interest">Interested In *</label>
+                            <select id="interest" name="interest" required>
+                                <option value="">Select an option</option>
+                                <option value="purchase">Vehicle Purchase</option>
+                                <option value="export">Export Inquiry</option>
+                                <option value="import">Import Services</option>
+                                <option value="fleet">Fleet/Wholesale</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="form-error">Please select an option</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your requirements..." required></textarea>
+                            <span class="form-error">Please enter your message (minimum 10 characters)</span>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">Send Message →</span>
+                            <span class="spinner"></span>
+                        </button>
+                        
+                        <div class="form-success" id="formSuccess">
+                            ✓ Thank you! Your message has been sent successfully. We'll get back to you soon.
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="contact-info animate-on-scroll">
+                    <h3>Contact Information</h3>
+                    <p class="contact-text">
+                        Whether you're looking to import vehicles, export to international markets, 
+                        or need fleet solutions, our team is ready to assist you with professional 
+                        service and competitive pricing.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📧</div>
+                            <div class="contact-method-info">
+                                <h4>Email Us</h4>
+                                <p>Qureshijamil160@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📞</div>
+                            <div class="contact-method-info">
+                                <h4>Call Pakistan</h4>
+                                <p>062-008-5344</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📞</div>
+                            <div class="contact-method-info">
+                                <h4>Call Thailand</h4>
+                                <p>064-339-5996</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-method-icon">⏰</div>
+                            <div class="contact-method-info">
+                                <h4>Business Hours</h4>
+                                <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">AM</div>
+                        <div class="logo-text">
+                            <span class="logo-main">AUTO MAX</span>
+                            <span class="logo-tagline">Used Car Super Dealer</span>
+                        </div>
+                    </a>
+                    <p>
+                        Premium automobile trading company specializing in international import and export 
+                        of quality vehicles. Serving Pakistan, Asia, Middle East, and Africa with excellence 
+                        for over 15 years.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="WhatsApp">📱</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#markets">Markets</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Vehicle Sourcing</a></li>
+                        <li><a href="#">Import/Export</a></li>
+                        <li><a href="#">Wholesale Trading</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Logistics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:062-008-5344">Pak: 062-008-5344</a></li>
+                        <li><a href="tel:064-339-5996">TH: 064-339-5996</a></li>
+                        <li><a href="mailto:Qureshijamil160@gmail.com">Email Us</a></li>
+                        <li>Rawalpindi, Pakistan</li>
+                        <li>Chonburi, Thailand</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 AUTO MAX. All rights reserved. | APDA Certified Member</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         JAVASCRIPT
+         ========================================== -->
+    <script>
+        // ==========================================
+        // Mobile Navigation Toggle
+        // ==========================================
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // ==========================================
+        // Navbar Scroll Effect
+        // ==========================================
+        const navbar = document.getElementById('navbar');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ==========================================
+        // Scroll Animation (Intersection Observer)
+        // ==========================================
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+            observer.observe(el);
+        });
+
+        // ==========================================
+        // Contact Form Validation & Handling
+        // ==========================================
+        const contactForm = document.getElementById('contactForm');
+        const formSuccess = document.getElementById('formSuccess');
+        const submitBtn = contactForm.querySelector('.submit-btn');
+
+        // Validation functions
+        const validators = {
+            name: (value) => value.trim().length >= 2,
+            email: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value),
+            phone: (value) => !value || value.trim().length >= 8,
+            interest: (value) => value !== '',
+            message: (value) => value.trim().length >= 10
+        };
+
+        // Real-time validation
+        Object.keys(validators).forEach(fieldName => {
+            const field = document.getElementById(fieldName);
+            if (field) {
+                field.addEventListener('blur', () => validateField(field, validators[fieldName]));
+                field.addEventListener('input', () => {
+                    if (field.parentElement.classList.contains('error')) {
+                        validateField(field, validators[fieldName]);
+                    }
+                });
+            }
+        });
+
+        function validateField(field, validator) {
+            const formGroup = field.parentElement;
+            const isValid = validator(field.value);
+            
+            if (!isValid) {
+                formGroup.classList.add('error');
+                return false;
+            } else {
+                formGroup.classList.remove('error');
+                return true;
+            }
+        }
+
+        // Form submission
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Validate all fields
+            let isFormValid = true;
+            Object.keys(validators).forEach(fieldName => {
+                const field = document.getElementById(fieldName);
+                if (field && !validateField(field, validators[fieldName])) {
+                    isFormValid = false;
+                }
+            });
+
+            if (!isFormValid) {
+                // Shake animation for visual feedback
+                contactForm.style.animation = 'shake 0.5s';
+                setTimeout(() => {
+                    contactForm.style.animation = '';
+                }, 500);
+                return;
+            }
+
+            // Show loading state
+            submitBtn.classList.add('loading');
+            submitBtn.disabled = true;
+
+            // Simulate form submission (replace with actual endpoint)
+            try {
+                await new Promise(resolve => setTimeout(resolve, 1500));
+                
+                // Show success message
+                formSuccess.classList.add('show');
+                contactForm.reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    formSuccess.classList.remove('show');
+                }, 5000);
+                
+            } catch (error) {
+                alert('There was an error sending your message. Please try again or contact us directly.');
+            } finally {
+                submitBtn.classList.remove('loading');
+                submitBtn.disabled = false;
+            }
+        });
+
+        // Add shake animation dynamically
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes shake {
+                0%, 100% { transform: translateX(0); }
+                10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+                20%, 40%, 60%, 80% { transform: translateX(5px); }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // ==========================================
+        // Smooth Scroll for Anchor Links
+        // ==========================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ==========================================
+        // Active Navigation Link Highlighting
+        // ==========================================
+        const sections = document.querySelectorAll('section[id]');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
